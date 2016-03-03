@@ -1,0 +1,3 @@
+The need for ever growing data standardization among the MSL community is an important step towards the ability of extracting practical and real data for debugging, statistical analyses and benchmarking during tournaments, as well as providing an effective way of allowing easy ad-hoc mixed teams formation in the future.
+
+[MSL World Model Data Struct](http://wiki.robocup.org/images/1/1a/MSL_WMDataStruct.pdf)
