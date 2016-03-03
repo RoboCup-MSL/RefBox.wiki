@@ -13,8 +13,8 @@ RefBox2015 has emerged from a need for inter-team cooperation and requirements f
 - Create a platform independent application, written in Java
 - Support for fast action modes with interlock capabilities, depending on the game status
 - Prevent (as much as possible) human errors by the assistant referee
-- Extension of the currently used character-based protocol
-- Extensive data log, including teams world model
+- Extension of the currently used [character-based protocol](https://github.com/RoboCup-MSL/RefBox2015/wiki/Basestation-Protocol)
+- Extensive [standard data log](https://github.com/RoboCup-MSL/RefBox2015/wiki/Standard-Logging), including teams world model
 - Easy configuration
 - Remote audience data show and field referee data show
 - "Fully" configurable
