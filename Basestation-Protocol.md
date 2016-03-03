@@ -1,5 +1,7 @@
 RefBox2015 uses the character-based protocol used in previous RefBox versions.
 
+This TCP connection is established by connecting to RefBox port 28097.
+
 ## Default Commands
 
 | Command       | Character |
