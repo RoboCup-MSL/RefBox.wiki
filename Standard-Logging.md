@@ -5,7 +5,7 @@ The need for ever growing data standardization among the MSL community is an imp
 The RefBox2015 receives data logging messages from teams basestations during the game.
 The objective is twofold:
 - Log each team world state to a file and share it once the match is finished. This file can be then used by teams to analyse and cross-validate with their own team perception of what happened during the game.
-- Use the data in real-time (during the match) in specific RefBox clients. For example, this information can be used by the AudienceClient to display a visualization for the audience, which includes each team's robots and perceived ball, for example.
+- Use the data in real-time (during the match) in specific RefBox clients. For example, this information can be used by the AudienceClient to display a visualization for the audience, which includes each team's robots and perceived ball, for example. This resource must not be used by the teams in any circumstance during the tournament and should be used only by the organization.
 
 # Data Logging Protocol
 
