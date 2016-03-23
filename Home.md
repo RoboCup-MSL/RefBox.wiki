@@ -1,3 +1,7 @@
+# Download
+
+Downloads are available [under the Releases page](https://github.com/RoboCup-MSL/RefBox2015/releases)
+
 # Motivation
 
 Rules have been changing over the past few years and the RefBox has been stable but has not evolved together
