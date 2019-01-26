@@ -9,7 +9,7 @@ This TCP connection is established by connecting to RefBox port 28097.
 | STOP | S |  |
 | START | s |  |
 | WELCOME | W | Sent to signal an established connection. |
-| WORLD_STATE | w | This seems not to be used anymore|
+| WORLD_STATE | w | This seems not to be used anymore @mbc|
 | RESET | Z | |
 | TESTMODE_ON | U | Reserved for RefBox debugging |
 | TESTMODE_OFF | u | Reserved for RefBox debugging |
