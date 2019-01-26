@@ -17,8 +17,8 @@ This TCP connection is established by connecting to RefBox port 28097.
 | YELLOW_CARD_CYAN | Y | |
 | RED_CARD_MAGENTA | r | |
 | RED_CARD_CYAN | R | |
-| DOUBLE_YELLOW_IN_MAGENTA | j | |
-| DOUBLE_YELLOW_IN_CYAN | J | |
+| DOUBLE_YELLOW_IN_MAGENTA | b | |
+| DOUBLE_YELLOW_IN_CYAN | B | |
 | FIRST_HALF | 1 |  |
 | SECOND_HALF | 2 |  |
 | FIRST_HALF_OVERTIME | 3 | |
@@ -46,5 +46,5 @@ This TCP connection is established by connecting to RefBox port 28097.
 | DROPPED_BALL | N |  |
 | REPAIR_OUT_MAGENTA | o | |
 | REPAIR_OUT_CYAN | O |  |
-| REPAIR_IN_MAGENTA | i |  |
-| REPAIR_IN_CYAN | I |  |
+| REPAIR_IN_MAGENTA | i | This seems not to be used anymore @mbc  |
+| REPAIR_IN_CYAN | I | This seems not to be used anymore @mbc |
