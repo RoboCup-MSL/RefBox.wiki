@@ -9,7 +9,7 @@ The objective is twofold:
 
 # Data Logging Protocol
 
-Each basestation is required to send, at a periodic rate (minimum 10 times per second), and using the TCP connection used to receive commands from the RefBox (character-based protocol), a data structure, which formal definition is in the [Data structure for World Model sharing in MSL](http://wiki.robocup.org/images/1/1a/MSL_WMDataStruct.pdf) document, available in the official [MSL Wiki](http://wiki.robocup.org/wiki/Middle_Size_League).
+Each basestation is required to send, at a periodic rate (minimum 10 times per second), and using the TCP connection used to receive commands from the RefBox (character-based protocol), a data structure, which formal definition is in the [Data structure for World Model sharing in MSL](https://msl.robocup.org/wp-content/uploads/2018/08/MSL_WMDataStruct.pdf) document, available in the official [MSL Wiki](https://msl.robocup.org).
 
 **IMPORTANT NOTICE** 
 
