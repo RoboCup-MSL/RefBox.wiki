@@ -1,4 +1,4 @@
-NOTE: MSL RefBox will start using a JSON based protocol for communication with the base stations (expected by the end of Fanuary 2020). The following information will be deprecated from that date forward.
+NOTE: MSL RefBox will start using a JSON based protocol for communication with the base stations (expected by the end of January 2020). The following information will be deprecated from that date forward.
 
 RefBox2015 uses the character-based protocol used in previous RefBox versions.
 
