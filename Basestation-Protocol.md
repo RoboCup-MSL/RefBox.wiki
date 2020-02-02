@@ -1,8 +1,14 @@
-NOTE: MSL RefBox will start using a JSON based protocol for communication with the base stations (expected by the end of January 2020). The following information will be deprecated from that date forward.
-
-RefBox2015 uses the character-based protocol used in previous RefBox versions.
-
+MSL RefBox now uses a JSON based protocol for communication with the base stations through a TCP connection. 
 This TCP connection is established by connecting to RefBox port 28097.
+
+Relevant information regarding the new protocol can be found in the following links:
+
+
+
+The following information refers to the previous character-based protocol.
+This was used until version 1.5.0 of the MSL RefBox (you can still find it at [this URL](https://github.com/RoboCup-MSL/RefBox2015/releases/tag/v1.5.0).
+**This version and protocol is now deprecated.**
+
 
 ## Command List
 
