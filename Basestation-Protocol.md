@@ -9,6 +9,7 @@ Relevant information regarding the new protocol can be found in the following li
 
 The following information refers to the previous character-based protocol.
 This was used until version 1.5.0 of the MSL RefBox (you can still find it at [this URL](https://github.com/RoboCup-MSL/RefBox2015/releases/tag/v1.5.0)).
+
 **This version and protocol is now deprecated.**
 
 
