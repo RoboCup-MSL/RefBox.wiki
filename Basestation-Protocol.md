@@ -2,7 +2,9 @@ MSL RefBox now uses a JSON based protocol for communication with the base statio
 This TCP connection is established by connecting to RefBox port 28097.
 
 Relevant information regarding the new protocol can be found in the following links:
-
+* [REFBOX V2.0 BETA Version – JSON formatted Commands and Connection Procedure](https://github.com/RoboCup-MSL/RefBox2015/blob/master/VERSION2_0_BETA.pdf)
+* [MSL RefBox list of Commands send to Base Stations.](https://github.com/RoboCup-MSL/RefBox2015/blob/master/jsonCommands.pdf)
+* [MSL RefBox table list of Commands send to Base Stations.](https://github.com/RoboCup-MSL/RefBox2015/blob/master/jsonCommandsTable.pdf)
 
 
 The following information refers to the previous character-based protocol.
